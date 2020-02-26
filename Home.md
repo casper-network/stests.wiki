@@ -1,1 +1,1 @@
-Welcome to the stests wiki!
+Welcome to the CasperLabs stests wiki!
